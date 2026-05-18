@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"> <!-- HTML5 charset -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Corner | Home</title>
+  <link rel="stylesheet" href="./styles3pg.css"> <!-- external CSS -->
+  
+  <style>
+    /* internal CSS requirement */
+    .welcome-box {
+      border: 2px solid #2a9d8f;
+      padding: 16px;
+      background-color: #fcfcf9;
+    }
+  </style>
+
+</head>
+<body>
+  <header>
+    <h1 id="site-title">Coffee Corner</h1> <!-- id selector -->
+    <nav>
+      <a href="3pg_website.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="contact.html">Contact</a>
+  </nav>
+  </header>
+
+
+  <main>
+    <!-- Class selector -->
+    <section class="hero">      
+        <h2>Welcome to Coffee Corner</h2>
+        <p class="welcome-box">
+            We serve Coffe, Tea, and fresh pastries in a cozy enivronment,
+        </p>
+
+        <!-- CSS Requirements -->
+         <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.VcltHbxWxm8vzhvMe1nz3wHaE8%3Fpid%3DApi&f=1&ipt=0c4771ae310746e744465cf38092713b850e2e14f57153a9c8cbf4108e3e3a98&ipo=images" alt="Cup of coffee" style="width:300px; border-radius:10px;">
+    </section>
+
+    <section class="vibe-section">
+        <h3> Our Vibe</h3>
+        <p>Our vibe is cozy, calm, and welcoming. Coffee Corner is a place to relax, enjoy quality drinks, and spend time with friends or your own thoughts in a comfortable atmosphere. </p>
+
+        <div class="vibe-pics">
+        <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse4.mm.bing.net%2Fth%2Fid%2FOIP.HhDCFrVhauHAxyWOG20Y7QHaE8%3Fpid%3DApi&f=1&ipt=aaa155720fbe8a894245a3e7eff2d1a57ccecc2f330aa4c5293a68eaf528c226&ipo=images" alt="Coffee GIF" width="250">
+        <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.mm.bing.net%2Fth%2Fid%2FOIP.O05_t9d4l9upxAQ4QEYKxgHaE8%3Fpid%3DApi&f=1&ipt=40e8eef28bd05d90738817ba1005f0ad9a1891feb4468bf43da5925242e7e0ea&ipo=images" alt="Coffee GIF" width="250">
+        <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse4.mm.bing.net%2Fth%2Fid%2FOIP.AgqOxw9XqVZty78mnfTggwHaHa%3Fpid%3DApi&f=1&ipt=cb9134c1c2f957551c52a1f7bcd56c9c08665e941dcb0b154676f387f1b47b98&ipo=images" alt="Coffee GIF" width="250">
+        </div>
+    </section>
+
+    <section class="newsletter-section">
+        <h3>Join Our Newsletter</h3>
+
+        <!-- Form 1 -->
+         <form>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email">
+
+            <label for="drink">Favorite Drink:</label>
+            
+            <!-- dropdown Rquirements -->
+             <select id="drink" name="drink">
+                <option value="coffee">Coffee</option>
+                <option value="Iced Tea">Iced Tea</option>
+                <option value="latte">Latte</option>
+                <option value="espresso">Espresso</option>
+                <option value="Hot Chocolate">Hot Chocolate</option>
+                <option value="Mocha">Mocha</option>
+                <option value="Iced Coffee">Iced Coffee</option>
+
+
+                
+             </select>
+
+             <button type="submit">Join</button>
+         </form>
+   
+    </section>
+  </main>
+
+<!-- special code for symbol -->
+  <footer>
+    <p>&copy; 2025 Coffee Corner</p>
+  </footer>
+</body>
+</html>
